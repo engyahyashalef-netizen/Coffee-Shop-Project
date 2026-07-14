@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create New Account – Cafe Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+<link rel="stylesheet" href="css/styles.css">
+<header>
+<div class="Logo">Cafe Shope</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.php">Menu</a></li>
+      <li><a href="order.php">order </a></li>
+      <li><a href="about.php">about</a></li>
+      <li><a href="contact.php">contact</a></li>
+    <li gl><a href="login.php">Login</a></li>
+    </ul>
+  </nav>
+  <div></div>
+</header>
+  <div class="register-container">
+    <h2>Create New Account</h2>
+
+    <div id="error-messages" class="error-message" style="display: none;">
+      <ul id="error-list" class="error-list"></ul>
+    </div>
+
+    <form action="register.php" method="POST" id="registerForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="required-field">First Name</label>
+          <input type="text" name="first_name" required>
+        </div>
+        <div class="form-group">
+          <label class="required-field">Last Name</label>
+          <input type="text" name="last_name" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="required-field">Email</label>
+        <input type="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label class="required-field">Username</label>
+        <input type="text" name="username" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="required-field">Password</label>
+          <input type="password" name="password" required>
+        </div>
+        <div class="form-group">
+          <label class="required-field">Confirm Password</label>
+          <input type="password" name="confirm_password" required>
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+      <p class="login-link">
+        Already have an account? <a href="login.php">Login here</a>
+      </p>
+    </form>
+  </div>
+<!-- footer.html -->
+<footer>
+  <p>&copy; 2025 University Café. All rights reserved.</p>
+  <p>Current time: <span id="current-time"></span></p>
+</footer>
+</body>
+</html>
+

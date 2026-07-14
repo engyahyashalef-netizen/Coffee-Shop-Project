@@ -1,0 +1,76 @@
+/* wrapper البطاقة */
+.customer-card {
+    max-width: 360px;
+    margin: 40px auto;
+    padding: 20px 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  /* عنوان البطاقة */
+  .customer-card h2 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: #333;
+  }
+  
+  /* كل مجموعة حقل */
+  .customer-card .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  /* تسميات الحقول */
+  .customer-card label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #444;
+  }
+  
+  /* حقول الإدخال و الـ textarea */
+  .customer-card input,
+  .customer-card textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    outline: none;
+    box-sizing: border-box;
+  }
+  
+  /* حاوية الأزرار */
+  .customer-card .form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  /* أزرار عامة */
+  .customer-card .btn {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+  
+  /* الزر الأساسي */
+  .customer-card .btn-primary {
+    background-color: #3498db;
+    color: #fff;
+  }
+  
+  /* الزر الثانوي (العودة) */
+  .customer-card .btn-secondary {
+    background-color: #e74c3c;
+    color: #fff;
+  }
+  
